@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html lang="bg"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Промоции | Hot &amp; Crusty Pepperoni</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#5d3f3e",
+                        "surface-container-low": "#f6f3f2",
+                        "on-secondary-container": "#5d2c00",
+                        "on-tertiary-container": "#fefaf1",
+                        "surface-container-highest": "#e5e2e1",
+                        "primary": "#b90027",
+                        "secondary": "#954a00",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#c9c6be",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#e31837",
+                        "surface-container": "#f0eded",
+                        "on-secondary-fixed": "#301400",
+                        "on-secondary-fixed-variant": "#723700",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#fffaf9",
+                        "on-background": "#1c1b1b",
+                        "surface": "#fcf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "background": "#fcf9f8",
+                        "on-tertiary-fixed": "#1c1c17",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-fixed": "#ffdcc6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "outline": "#916e6d",
+                        "secondary-container": "#fd8100",
+                        "inverse-primary": "#ffb3b1",
+                        "inverse-surface": "#313030",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb3b1",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#ffb785",
+                        "on-tertiary-fixed-variant": "#484741",
+                        "tertiary-fixed": "#e6e2d9",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-tint": "#bf0029",
+                        "tertiary-container": "#75736c",
+                        "surface-container-high": "#eae7e7",
+                        "primary-fixed": "#ffdad8",
+                        "outline-variant": "#e6bdbb",
+                        "tertiary": "#5c5b54",
+                        "on-primary-fixed-variant": "#92001d",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "on-primary-fixed": "#410007"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "20px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "lg": "48px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-bold": ["Be Vietnam Pro"],
+                        "headline-xl": ["Anton"],
+                        "headline-lg": ["Anton"],
+                        "headline-lg-mobile": ["Anton"],
+                        "headline-md": ["Anton"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "price-display": ["Anton"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "0.02em"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "0.02em"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.1"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6"}],
+                        "price-display": ["24px", {"lineHeight": "1"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pizza-shadow {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        }
+        .interactive-scale:active {
+            transform: scale(0.98);
+        }
+        .promo-gradient {
+            background: linear-gradient(135deg, #b90027 0%, #e31837 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 shadow-sm bg-surface dark:bg-background h-20">
+<nav class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-full">
+<div class="flex items-center gap-lg">
+<a class="text-headline-md font-headline-md text-primary dark:text-primary-container uppercase tracking-tighter" href="#">
+                    Hot &amp; Crusty Pepperoni
+                </a>
+<div class="hidden md:flex gap-md">
+<a class="text-on-surface dark:text-on-background font-body-md hover:text-primary-container transition-colors duration-200" href="#">Меню</a>
+<a class="text-primary dark:text-primary-container border-b-2 border-primary font-bold pb-1 hover:text-primary-container transition-colors duration-200" href="#">Промоции</a>
+<a class="text-on-surface dark:text-on-background font-body-md hover:text-primary-container transition-colors duration-200" href="#">За нас</a>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<button class="material-symbols-outlined p-2 text-on-surface hover:bg-surface-container rounded-full transition-colors">
+                    shopping_cart
+                </button>
+<button class="bg-primary text-on-primary px-md py-sm rounded-lg font-headline-md uppercase tracking-wide interactive-scale hover:bg-primary-container transition-all">
+                    Поръчай сега
+                </button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-lg">
+<!-- Hero Section for Promotions -->
+<section class="mb-xl relative overflow-hidden rounded-xl bg-on-background min-h-[300px] flex items-center">
+<div class="absolute inset-0 z-0 opacity-60">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-resolution, close-up shot of a sizzling pepperoni pizza with melting mozzarella cheese and crispy crust. The lighting is warm and cinematic, highlighting the vibrant reds of the sauce and pepperoni against the creamy white of the cheese. The background is a dark, rustic kitchen setting, creating a professional and appetizing food-focused aesthetic that feels bold and energetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9-UKZUpoVEun61bfyWk27IuePZT3kDc1Vl-PwbWm1KhfnIx6lY3Bc3FrzouPqu74C4yemrrFphpK7MkAZkOSlZavJmpVxNepvEeCI4ZH2fkKdm0Ig9zXVTr22wne-uh_2Jof5R08o5bDWU-lb5ZrlKd1FcV5NwLi6mQXf4sxxI_R9ae0ARq42zIBLXsO_TXUPbgtOT5st4XJumfbJDWzZJYEYkl8ltrCe4jejlcCQiDTyyLLkLpuyp069Fnef90wyThFZeH5KbGkA')"></div>
+</div>
+<div class="relative z-10 px-md md:px-xl py-lg text-white max-w-2xl">
+<h1 class="text-headline-xl font-headline-xl uppercase mb-sm">Горещи оферти</h1>
+<p class="text-body-lg mb-md text-surface-container-low">Най-добрите вкусове на най-добрите цени. Открий своето перфектно комбо днес.</p>
+<div class="flex gap-sm">
+<span class="bg-secondary-container text-on-secondary-container font-label-bold px-sm py-xs rounded-full uppercase">Само този месец</span>
+</div>
+</div>
+</section>
+<!-- Promotions Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- Main Feature: Combo for Two -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-white pizza-shadow border border-surface-container-high flex flex-col md:flex-row h-full">
+<div class="w-full md:w-1/2 h-64 md:h-auto overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Two large pepperoni pizzas placed on a wooden table alongside two tall glasses of cold cola with ice cubes. The scene is lit with bright, natural daylight coming from a side window, creating sharp, clean shadows and a high-contrast look. The colors are dominated by vibrant reds, deep browns, and bright whites, evoking a sense of a shared, energetic urban lunch break." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBD0zAMPerOUanlJ1XiB0vt2M62RZjZiHHqh6cl6Wvr-c-0ZoTiD-YS4GlSBWwPefiQD_08idpYedE5H7XeIGgdaPpbgHuY-3Alz7KN2ZWzVpa4U0yp9fK_juYWf7BfIVDRqKI6kUqUcNKAXmiSIQyhPnq-vUU-fqFVkgSqc7CCvQm1MNxEwSX8VdGHPknuyen2sFzxWpTkp8kyCkwsoTgA7maGt6bYYhggE5RkZGQFxkTQ15gDptD5ZupZlIV1Q5N8PnpMZF24eHE1')"></div>
+</div>
+<div class="w-full md:w-1/2 p-md flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-sm">
+<span class="bg-primary text-on-primary font-label-bold px-sm py-xs rounded-full uppercase text-xs">Най-популярно</span>
+<div class="flex flex-col items-end">
+<span class="text-on-surface-variant line-through text-sm">34.80 лв.</span>
+<span class="text-price-display font-price-display text-primary">24.90 лв.</span>
+</div>
+</div>
+<h2 class="text-headline-md font-headline-md uppercase mb-xs">Комбо за двама</h2>
+<p class="text-on-surface-variant mb-md">2 средни пици по избор + 2 напитки 500мл + 1 порция чеснови хлебчета.</p>
+<div class="flex flex-wrap gap-xs mb-md">
+<span class="bg-secondary bg-opacity-10 text-secondary font-label-bold px-sm py-xs rounded-full text-xs">Спести 10 лв.</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-sm rounded-lg font-headline-md uppercase interactive-scale hover:bg-primary-container transition-colors">
+                        Добави в количката
+                    </button>
+</div>
+</div>
+<!-- Side Item: Family Sunday -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-white pizza-shadow border border-surface-container-high flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A festive family dinner scene centered around three large pizzas with various toppings like pepperoni, mushrooms, and bell peppers. The environment is warm and inviting, with soft glowing overhead lights and blurred figures of people laughing in the background. The visual style is tactile and rich, with a focus on the abundant variety of food and the joyous atmosphere of a family gathering." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDX3gMM0oUaBMRPYDo7nA6H-nnlDJ0KcxvkUSKk41y3G42cN0l6RMw5CCm8XF8AnVJgsXhX7wqaiDU4V7teuHc4D0bXXsZAk4W7LvbORutsWObXE0_udEjFR62UFDAvag2WE5j_cMIleg_vIGOIXSlYU-h9Bdm2jXSphKBozYao_q4WCvnIZ2W83W3-PgkXFo7xNxVL8lhVzaW91v_TLTQT37fCWu4C1T50fE7_Rjgpaa77TWik7SuGwSbWdP4cSmdp24k7HSFAu4ev')"></div>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-lg font-price-display">
+                        -25%
+                    </div>
+</div>
+<div class="p-md flex-grow flex flex-col justify-between">
+<div>
+<h2 class="text-headline-md font-headline-md uppercase mb-xs">Семейна неделя</h2>
+<p class="text-on-surface-variant text-sm mb-md">3 големи пици по избор. Валидно всяка неделя за доставка и на място.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-price-display font-price-display">42.00 лв.</span>
+<button class="material-symbols-outlined bg-surface-container-high p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+                            add
+                        </button>
+</div>
+</div>
+</div>
+<!-- Row 2: Pizza + Drink -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-white pizza-shadow border border-surface-container-high flex flex-col">
+<div class="h-48 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A single slice of pepperoni pizza being lifted, with long, gooey strands of melted mozzarella cheese stretching from the rest of the pizza. A chilled glass bottle of sparkling water sits next to it on a dark slate surface. The lighting is focused and dramatic, highlighting the texture of the crust and the oily sheen of the pepperoni slices. The color palette is high-contrast, dominated by deep reds and bright whites." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtMjXWLHK5Kt_6bZA6nbcVEWLF-c8aph_hPXg8XxrA9O-heZYBPvmC89zYhRTyTwVRgTLsJ2FHtk3_33V83KQcuqV4InMUM5Hb0WoNZQzlRVRiZaEklHAMzCijoFbw6Yrw3y6QjGLF-3H6-Wxl6e9oprcyeITmwBcGUKUID9_Z--eOcJ6uUb2WrIo5X7EdWALGEfr57GZnoiflflIIVVyPpEqMJkBY72IuBiqGCeN_L-BNSTPn2-1Xpzy4rzRbOG4X8nR3jwsfZlVS')"></div>
+</div>
+<div class="p-md flex-grow flex flex-col justify-between">
+<div>
+<h2 class="text-headline-md font-headline-md uppercase mb-xs">Пица + Напитка</h2>
+<p class="text-on-surface-variant text-sm mb-md">Перфектният обяд. 1 малка пица + 1 Coca-Cola 330мл.</p>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-price-display font-price-display">11.90 лв.</span>
+<button class="material-symbols-outlined bg-surface-container-high p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+                            add
+                        </button>
+</div>
+</div>
+</div>
+<!-- Row 2: Party Pack -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-on-surface-variant text-white pizza-shadow flex flex-col md:flex-row">
+<div class="p-md md:w-1/2 flex flex-col justify-center">
+<span class="text-secondary-container font-label-bold uppercase text-xs mb-2">За големи компании</span>
+<h2 class="text-headline-lg font-headline-lg uppercase mb-sm">Парти Пакет</h2>
+<p class="text-surface-variant text-sm mb-md">5 големи пици + 2 бутилки Coca-Cola 1.5л + 2 порции крилца. Спестявате над 30 лв!</p>
+<div class="flex items-center gap-md">
+<span class="text-headline-md font-price-display">89.00 лв.</span>
+<button class="bg-primary-container text-white px-md py-2 rounded-lg font-label-bold uppercase interactive-scale">
+                            Поръчай
+                        </button>
+</div>
+</div>
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A massive spread of five diverse pizzas, dozens of golden-brown chicken wings, and two large soda bottles on a sleek black table. The style is urban and high-energy, with neon-like red lighting accents reflecting off the glass bottles. The composition is a flat lay, emphasizing the scale and abundance of the meal. The overall mood is vibrant, celebratory, and unapologetically bold." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuZGFSMkxXojMdLqsEw0jc-AvMd3zgu_8-mWXf1rIm413Jkl597nB4jLSLnTWaqO6LqOJ9dlVhK1lWOJmywJeDFZ3rv4vQaFeADSCkFlFv9NwTxhTusQGHG1fAaBSRgXa1Sas8BBxSqoe_IgEMJK9RM2caxu27VvzIpFveekqKgpMdprYHeE1tAvw9LavtN6au5EYGWrjd3teRCkWZLXxT6N0yvlNvpgAtvEH8-ZBcrwCXSk-BEdsx9Lq5yfrnlpuw-uE3s5hyOTh3')"></div>
+</div>
+</div>
+</div>
+<!-- Call to Action Section -->
+<section class="mt-xl p-lg rounded-xl promo-gradient text-white text-center">
+<h2 class="text-headline-lg font-headline-lg uppercase mb-md">Искаш още отстъпки?</h2>
+<p class="text-body-lg mb-lg max-w-xl mx-auto">Регистрирай се в нашето приложение и получи 10% отстъпка от първата си поръчка!</p>
+<div class="flex flex-col md:flex-row gap-md justify-center items-center">
+<button class="flex items-center gap-sm bg-on-background px-md py-sm rounded-lg interactive-scale">
+<span class="material-symbols-outlined">apps</span>
+<span class="font-label-bold">App Store</span>
+</button>
+<button class="flex items-center gap-sm bg-on-background px-md py-sm rounded-lg interactive-scale">
+<span class="material-symbols-outlined">play_arrow</span>
+<span class="font-label-bold">Google Play</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl bg-surface-container-highest dark:bg-surface-variant">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div>
+<span class="text-headline-md font-headline-md text-primary mb-md block">Hot &amp; Crusty Pepperoni</span>
+<p class="text-on-surface-variant text-body-md">Най-добрата пица в града, приготвена с любов и най-пресните съставки.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-label-bold font-label-bold text-on-surface uppercase mb-xs">Навигация</h4>
+<a class="text-on-surface-variant dark:text-surface-container-low hover:text-primary underline transition-opacity" href="#">Контакти</a>
+<a class="text-on-surface-variant dark:text-surface-container-low hover:text-primary underline transition-opacity" href="#">Общи условия</a>
+<a class="text-on-surface-variant dark:text-surface-container-low hover:text-primary underline transition-opacity" href="#">Доставка</a>
+<a class="text-on-surface-variant dark:text-surface-container-low hover:text-primary underline transition-opacity" href="#">Локации</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-label-bold font-label-bold text-on-surface uppercase mb-xs">Следвай ни</h4>
+<div class="flex gap-md">
+<button class="material-symbols-outlined text-primary text-3xl opacity-80 hover:opacity-100 transition-opacity">facebook</button>
+<button class="material-symbols-outlined text-primary text-3xl opacity-80 hover:opacity-100 transition-opacity">photo_camera</button>
+<button class="material-symbols-outlined text-primary text-3xl opacity-80 hover:opacity-100 transition-opacity">play_circle</button>
+</div>
+<p class="mt-md text-on-surface-variant text-sm">© 2024 Hot &amp; Crusty Pepperoni. Всички права запазени.</p>
+</div>
+</div>
+</footer>
+<!-- Contextual FAB - suppressed on promotions page per instructions, but let's assume it belongs on the menu/main flow -->
+<!-- Not rendering FAB here as it's a specific sub-page/listing -->
+<script>
+        // Micro-interactions for quantity selectors and buttons
+        document.querySelectorAll('.interactive-scale').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+    </script>
+</body></html>
